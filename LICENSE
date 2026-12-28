@@ -1,0 +1,55 @@
+TorchShift / AI传火协议
+Copyright (c) 2026 LuErLXC
+https://github.com/LuErLXC/torchshift
+
+English
+
+You can use, adapt and sell TorchShift, including unchanged copies.
+You do not have to publish your additions or contact the author.
+
+Content — CC BY 4.0
+The prompts, documentation, case studies, exercises and illustrations are
+licensed under Creative Commons Attribution 4.0 International. This includes
+the same material in the offline page and download packs. When sharing it,
+credit the author, link to the source and license, indicate any changes
+and retain previous notices. Do not restrict recipients' rights to reuse
+the original material under CC BY 4.0. See LICENSES/CC-BY-4.0.txt.
+
+Sample credit for an adaptation
+    TorchShift © 2026 LuErLXC — https://github.com/LuErLXC/torchshift
+    CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+    Changes made — Adapted the handoff prompt for a design team.
+
+Code — MIT
+The software in tools/release.py and tools/ui/ and the code in the offline
+page are licensed under MIT. Include the copyright and permission notices
+in all copies or substantial portions of the software. See LICENSES/MIT.txt.
+
+Project identity
+You may name TorchShift or AI传火协议 to credit the project or describe
+your work. Neither license grants trademark rights or permission to present
+your edition as an official release or as endorsed by LuErLXC.
+
+中文
+
+你可以使用、修改和销售这套材料，也可以原样销售。你无须公开自己新增的内容，
+也无须事先联系作者。
+
+内容采用 CC BY 4.0
+提示词、文档、案例、练习和配图采用知识共享署名 4.0 国际许可协议，离线页和
+下载包中的这些内容同样适用。分享时请注明作者，附上原作和许可链接，标明修改，
+保留已有的署名和修改说明。请勿限制接收者按原许可使用原作的权利。
+许可全文见 LICENSES/CC-BY-4.0.txt。
+
+改编版署名示例
+    《AI传火协议》© 2026 LuErLXC — https://github.com/LuErLXC/torchshift
+    CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+    本版为设计团队改写了交接提示词。
+
+代码采用 MIT
+tools/release.py、tools/ui/ 和离线页中的程序代码采用 MIT 许可。
+复制全部代码或其中的实质性部分时，请保留版权和许可声明。全文见 LICENSES/MIT.txt。
+
+项目名称和标识
+署名或介绍作品来源时可以使用“TorchShift”和“AI传火协议”这两个名称。上述许可
+不授予商标权，也不代表你的版本由项目官方发布或获得 LuErLXC 背书。
