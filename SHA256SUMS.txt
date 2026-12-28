@@ -1,4 +1,0 @@
-6ea36482fe6a66d03084ebe21b69084ce6b5bf01c81c6230e59740fa382acd5c  TorchShift-Offline.html
-028bc6ee391e41b6f2262c54b1e93d078852f979dbf30ee650b1d0d5708b0ac9  TorchShift-Protocol-en-v1.0.0.zip
-4696f639bb15194202d8de3e51ddacaeb9147eb80cd9624fdb111f98ae7a41b8  TorchShift-Protocol-zh-CN-v1.0.0.zip
-9d2c211a4cf11f19809afedea39e6fb08b2a205e71f560fe04545d1f89fe6125  TorchShift-v1.0.0.zip
