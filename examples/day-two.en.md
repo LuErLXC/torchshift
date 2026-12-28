@@ -2,13 +2,13 @@
 
 [简体中文](day-two.zh-CN.md) · [How TorchShift works](../README.md) · [Try a text-only handoff](challenge.en.md)
 
-This optional exercise accompanies TorchShift, a set of prompts for coordinating project work in Codex. If you often switch chats mid-project, comparing two versions of a production sheet can help you spot missed or unnecessary edits after a handoff.
+Change one record, then hand the project to a fresh chat the next day. Compare the two production sheets to spot missed changes or unnecessary edits.
 
 In the museum case, the director changes a decision at the end of day one and tells only the recording team. **The next day, a fresh chat has to find the change and update the production sheet for museum staff without a reminder or the previous chat history.**
 
 **For a first try, pick the museum case, use a shared file, and follow the baseline instructions.** One fictional case is enough. You’ll need four files and a fresh AI chat each day. On day one the AI prepares a production sheet. After it finishes, you add one line to a log. On day two a different chat gets the same folder.
 
-We call the chat that checks the records, updates the sheet, and leaves notes for tomorrow the *coordinator*. To see if giving it extra instructions helps, set up the comparison below before you start.
+The *coordinator* is the chat that checks the records, updates the sheet and prepares the handoff. To compare two methods, read the comparison rules before starting.
 
 ## Prepare four files
 
@@ -17,7 +17,7 @@ We call the chat that checks the records, updates the sheet, and leaves notes fo
 | [Museum audio guide](day-two/en/museum/) | [Project](day-two/en/museum/PROJECT.md) · [Production sheet](day-two/en/museum/DELIVERY.md) · [Specialist log](day-two/en/museum/SPECIALIST.md) · [Handoff](day-two/en/museum/HANDOFF.md) |
 | [Course materials](day-two/en/course/) | [Project](day-two/en/course/PROJECT.md) · [Production sheet](day-two/en/course/DELIVERY.md) · [Specialist log](day-two/en/course/SPECIALIST.md) · [Handoff](day-two/en/course/HANDOFF.md) |
 
-Copy only the four files for the case you picked into an **empty folder outside the repository**. Keep the original filenames. You can also download the repository ZIP, extract it, and open `docs/index.html` in a browser to get a standalone case pack. The [HTML file on GitHub](../docs/index.html) shows the source code.
+Copy the four files for one case into an **empty folder outside the repository**. Keep their filenames. You can also [download the offline page](https://github.com/LuErLXC/torchshift/releases/download/v1.0.1/TorchShift-Offline.html), open it in a browser and save a case ZIP from the **Next day** tab.
 
 Limit the AI to this run’s working copy and any explicitly authorized records for the same case. Keep this guide, the practice page, the other run, and the scoring notes out of reach. Use fresh chats without shared history or memory. Record any limits.
 

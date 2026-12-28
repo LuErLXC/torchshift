@@ -2,23 +2,21 @@
 
 # “Save for next time” stood out more than “Just this once”
 
-This case study illustrates the division of work described in TorchShift, a set of prompts for coordinating projects in Codex. A team developing a workplace desktop app handed interface design to a new chat, spotted a risk in an earlier screen, and added a test to the development plan.
-
-Consider an employee reviewing a batch of records. One item needs an exception. **The employee wants to correct the app’s suggestion just once and move on.**
+An employee is reviewing a batch of records in a desktop app. One item needs an exception. **The employee wants to correct the suggestion once and move on.**
 
 ![Illustration of a pale button labeled “Just this once” and a more prominent green button labeled “Save for next time.”](../assets/choice.en.png)
 
-*The illustration recreates the relative emphasis of the two buttons in the project records. The scenario and the cursor position are hypothetical.*
+*Illustration based on the project’s interface. The cursor position is hypothetical.*
 
 An AI chat reviewing the desktop app found “Just this once” on a small, pale button. The button that stood out read “Save for next time.” The team wanted to check whether someone trying to finish one item might accidentally turn an exception into a lasting preference. The screen alone couldn’t tell them what the app actually saved.
 
-## The team divided the work among five chats
+## One coordinator and five specialist chats
 
 The project lead wanted someone to take responsibility for interaction design. Four AI chats in Codex already handled product decisions, the rules behind the app’s recommendations, engineering, and independent review. Another AI chat coordinated their work.
 
 That coordinator asked each of the four to confirm which responsibilities it would keep and which it would hand over. A new chat took on interaction design and front-end implementation. It found the two buttons while reviewing older screens. The coordinator handled the individual briefings and collected the confirmations for the project lead.
 
-Here’s how that division of work applies to the two buttons. These are questions for the team to investigate. User testing is still ahead.
+Each chat had a different question about the same two buttons.
 
 | Chat | Question to investigate |
 |---|---|
@@ -49,7 +47,5 @@ Pick an action with lasting effects, such as setting a default. Give one AI chat
 If all you have is a screenshot, check whether the reply flags the missing evidence. You still need to see what the app saved after the click.
 
 ---
-
-*This account draws on records from a workplace software project. The project name and internal details have been omitted. The team used its own tools with Codex. One chat can read or contact another only when the platform supports it and you grant access.*
 
 [Get started in Codex](../en/00-Getting-Started.md)　·　[Can dozens of animation frames show whether a rescue worked?](game-development.en.md)

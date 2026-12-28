@@ -18,7 +18,7 @@ For comparisons, hold tools, model, permissions, and time limits constant. Save 
 
 ### Suggest an edit
 
-Identify the file and heading. For translation fixes, quote only the relevant public wording in both languages and explain where meaning or authority changes. For a workflow change, show one small task that would go differently. Keep edits to the core protocol separate from examples. Check both languages, the offline page’s copyable prompts, and relative links in an extracted copy.
+Link the file and heading. For a translation fix, show where the two versions differ in meaning or permission. For a change to a prompt, include a small task that demonstrates the difference.
 
 ## 下一位接手的人，还得重做哪一步？
 
@@ -36,4 +36,4 @@ Identify the file and heading. For translation fixes, quote only the relevant pu
 
 ### 建议修改
 
-写明文件和小节。翻译问题只引必要的中英文公开原句，说清含义或权限差在哪。改工作方法时，给一件改完以后做法会不同的小事。核心协议和案例分开修改。检查双语页面、离线页复制出来的文本，以及解压后能否正常打开相对链接。
+请附上文件链接和小节标题。翻译问题请指出两种语言在哪处含义或授权范围不同。修改提示词时，可以举一个能看出区别的小任务。

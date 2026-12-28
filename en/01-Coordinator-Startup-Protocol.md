@@ -1,4 +1,4 @@
-# Universal AI Collaboration System · Coordinator Startup Protocol v1.0
+# TorchShift · Coordinator Startup Protocol v1.0
 
 From now on, I designate this chat as the coordinator for this project.
 

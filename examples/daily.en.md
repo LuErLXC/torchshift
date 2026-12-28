@@ -2,7 +2,7 @@
 
 [简体中文](daily.zh-CN.md) · [How TorchShift works](../README.md) · [Handoff template for a new chat](snapshot.en.md)
 
-This template is part of TorchShift, a set of prompts for coordinating projects in Codex. When a decision changes mid-project, use it to have one chat trace where the old version is still in use and which findings still hold.
+When a decision changes, use this prompt to find out where the old version is still in use and which findings still hold.
 
 Suppose you rejected an animation in the art chat, but the testing chat still uses that version as a reference. You can keep working with the art chat while another chat checks where the old version is still in use.
 

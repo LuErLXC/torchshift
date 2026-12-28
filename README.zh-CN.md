@@ -8,11 +8,11 @@
 
 [English](README.md)　·　[使用说明](zh-CN/00-使用说明.md)　·　[游戏开发案例](examples/game-development.zh-CN.md)　·　[企业软件案例](examples/desktop-software.zh-CN.md)
 
-[中文提示词包](https://github.com/LuErLXC/torchshift/releases/download/v1.0.0/TorchShift-Protocol-zh-CN-v1.0.0.zip)　·　[双语完整包](https://github.com/LuErLXC/torchshift/releases/download/v1.0.0/TorchShift-v1.0.0.zip)　·　[下载离线工具](https://github.com/LuErLXC/torchshift/releases/download/v1.0.0/TorchShift-Offline.html)
+[中文提示词包](https://github.com/LuErLXC/torchshift/releases/download/v1.0.1/TorchShift-Protocol-zh-CN-v1.0.1.zip)　·　[双语完整包](https://github.com/LuErLXC/torchshift/releases/download/v1.0.1/TorchShift-v1.0.1.zip)　·　[下载离线工具](https://github.com/LuErLXC/torchshift/releases/download/v1.0.1/TorchShift-Offline.html)
 
 ## 它替你做的事
 
-几个 AI 分头做项目时，常常是你在窗口之间传话、催进度、收结果。这里把这些事交给一个固定的对话。提示词里称它为“总控”。你可以一直跟它说，也可以随时去找负责某一部分的 AI 单独做事。
+几个 AI 分头干活，你常常得在窗口之间传话、催进度、收结果。选一个对话做“总控”，这些事就可以交给它。想单独改一段程序或一张图时，你照样可以直接找负责它的 AI。
 
 比如在一个实际的游戏项目里，主创临时加了一条玩法规则，要求先改设计，别动试玩版。
 
@@ -53,7 +53,7 @@
 
 [![两种选择的界面示意](assets/choice.zh-CN.png)](examples/desktop-software.zh-CN.md)
 
-案例已匿名，配图按记录重绘。两个项目使用的自有工具没有随包分发。
+两篇案例均来自真实项目，配图根据匿名记录重绘。
 
 ## 文件索引
 
@@ -72,13 +72,13 @@
 
 ## 可选练习
 
-使用项目不需要先做练习。以下材料都是虚构的，适合在不提供私人文件的情况下试用。
+练习使用虚构资料，无需提供自己的项目文件。
 
 - [单次检查](examples/first-check.zh-CN.md)　对照邀请函、提醒邮件和日历，找出改期后遗漏的地方。
 - [AI 接班挑战](examples/challenge.zh-CN.md)　用 180 字交接一个播客项目，检查换对话后遗漏的信息。另有[邮件加试](examples/challenge.zh-CN.md#email)。
 - [只说一次，隔天接着干](examples/day-two.zh-CN.md)　在一份记录里改一次决定，次日用新对话接手，直接核对它改过的文件。
 
-**离线工具**　[下载 HTML 文件](https://github.com/LuErLXC/torchshift/releases/download/v1.0.0/TorchShift-Offline.html)，用浏览器打开。完整包里也有同一份文件，路径是 `docs/index.html`。你可以在本地复制提示词、查看案例、下载练习资料。网页不调用模型。
+**离线工具**　[下载 HTML 文件](https://github.com/LuErLXC/torchshift/releases/download/v1.0.1/TorchShift-Offline.html)，用浏览器打开。完整包里也有同一份文件，路径是 `docs/index.html`。你可以在本地复制提示词、查看案例、下载练习资料。网页不调用模型。
 
 ## 来自作者的一点私心
 
@@ -98,6 +98,6 @@
 
 ## 许可
 
-提示词、文档、配图和练习采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。可以改编、商用。分享时请署名 LuErLXC，附上出处和许可链接，改过的地方请说明。程序采用 [MIT 许可](LICENSES/MIT.txt)，请保留版权和许可声明。是否邀请作者参与，完全自愿。
+提示词、文档、配图和练习采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。可以改编、商用。分享时请署名 LuErLXC，附上出处和许可链接，改过的地方请说明。程序采用 [MIT 许可](LICENSES/MIT.txt)，请保留版权和许可声明。
 
-[许可范围与署名示例](LICENSE)　·　协议 v1.0　·　提示词保留《通用 AI 协同工作系统》原题。
+[许可范围与署名示例](LICENSE)

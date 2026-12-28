@@ -1,8 +1,8 @@
 # Single review · A rescheduled talk
 
-[TorchShift](../README.md) is a set of project coordination prompts for Codex. This optional exercise illustrates a single check across three fictional records. You can also just read the sample result.
+[TorchShift](../README.md) · [简体中文](first-check.zh-CN.md)
 
-[简体中文](first-check.zh-CN.md)
+The talk has moved. Check the invitation, the reminder and the calendar for the old date. All three records are fictional.
 
 ## Example to paste into a fresh chat
 

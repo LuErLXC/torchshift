@@ -1,6 +1,6 @@
 # TorchShift · Getting started
 
-**TorchShift is a set of project coordination prompts for Codex.** One chat reviews progress, proposes a division of work, checks the results and leaves a note for whoever takes over. We call that chat the coordinator.
+**TorchShift is a set of project coordination prompts for Codex.** One chat reviews progress, proposes a division of work, checks the results and leaves a note for whoever takes over. That chat is the coordinator.
 
 Independent developers and small teams can start in one conversation. No plugin is required. Your tools and permissions determine whether a chat can read or contact others. If it only has file access, give it the project files you have permission to share.
 
@@ -9,7 +9,7 @@ Independent developers and small teams can start in one conversation. No plugin 
 This folder contains the guide and five prompts. Choose the file for the job at hand.
 
 1. Pick a chat in your Codex project to coordinate the work.
-2. Open the [startup prompt](01-Coordinator-Startup-Protocol.md). Send the full text and one request below together. You can also attach just that file and ask the chat to read it in full before following your limits. The original file uses the title *Universal AI Collaboration System*.
+2. Open the [startup prompt](01-Coordinator-Startup-Protocol.md). Send the full text and one request below together. You can also attach just that file and ask the chat to read it in full before following your limits.
 3. Give it your goal, the deliverable and the materials it may review. Keep the first pass read-only. Look for evidence of current progress and a proposed division of work.
 
 For a one-off review you can send a short request on its own. Check permissions before delegating or scheduling work.

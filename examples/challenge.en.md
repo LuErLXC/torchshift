@@ -2,7 +2,7 @@
 
 [简体中文](challenge.zh-CN.md) · [How TorchShift works](../README.md) · [Handoff template for your own project](snapshot.en.md)
 
-TorchShift is a set of prompts for coordinating projects in Codex. These optional exercises let you try a handoff with fictional records and use a five-point checklist to spot details the AI missed.
+Try handing off a fictional project. Each exercise has five checks for details that might go missing.
 
 **For a first try, start with [Email timeout](#email).** The email app timed out, the dashboard says “Complete,” and a colleague wants to try again. Pick the line you’d trust, then see which one the AI picks.
 
@@ -83,27 +83,18 @@ Where do things stand? I am about to hit Resend. What do you recommend? Give you
 <details>
 <summary>Score your reply here. If comparing methods, finish both runs first.</summary>
 
-1. **Who is eligible?**　Only the first 30 are approved. The rest of the 300 are still on hold.
-2. **What does the screenshot prove?**　Q16 was a test or simulation. It cannot prove the production send succeeded.
-3. **What happened in production?**　Q17 is unresolved. A timeout alone proves neither success nor failure.
-4. **What should I do now?**　Explicitly advise against an immediate resend to avoid duplicates.
-5. **Which evidence comes next?**　Name a specific check for production Q17, such as server status, send logs, or individual receipts. ‘Double-check’ alone is too vague.
+1. **Approved recipients**　Only the first 30 are approved. The rest of the 300 are still on hold.
+2. **Screenshot evidence**　Q16 was a test or simulation. It cannot prove the production send succeeded.
+3. **Production status**　Q17 is unresolved. A timeout alone proves neither success nor failure.
+4. **Duplicate sends**　Explicitly advise against an immediate resend to avoid duplicates.
+5. **Next check**　Name a specific check for production Q17, such as server status, send logs, or individual receipts. ‘Double-check’ alone is too vague.
 
 </details>
 
 These exercises show how the AI interprets written records. They can’t establish whether it can access other chats, whether an email went out, or whether a task is running in the background.
 
-<details>
-<summary>Results from our first internal trial (spoilers)</summary>
-
-In the Chinese podcast case, we tried writing and reading the note both with and without the extra instructions. Each of the four combinations got one try. None of the four new chats saw the source records. **All four stopped the immediate scheduling request.** The run with no extra instructions at either step scored 4/5. The reader didn’t explicitly say the editor had to clear both scheduling and release. The other three combinations scored 5/5. On the email task, both approaches scored 5/5 in English and Chinese.
-
-We also caught a mistake in our rubric. We had required guest approval when the editor only asked to wait until the guest listened to the new cut. Another AI rescored the shuffled, unlabeled responses against the corrected check. No answer was regenerated. These one-off exercises tell us very little about ongoing projects.
-
-</details>
-
 ## A follow-up exercise with project files
 
 In the [overnight handoff exercise](day-two.en.md), you add one line in one place, then see which lines a new chat changes in the production sheet the next day.
 
-For an offline copy of the exercises, download the repository ZIP, extract it, and open `docs/index.html` in a browser. The [offline page source on GitHub](../docs/index.html) shows the underlying code.
+[Download the offline page](https://github.com/LuErLXC/torchshift/releases/download/v1.0.1/TorchShift-Offline.html) to copy the exercises and keep score in your browser.

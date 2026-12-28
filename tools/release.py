@@ -12,7 +12,7 @@ from urllib.parse import unquote
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = 'v1.0.0'
+VERSION = 'v1.0.1'
 HTML = ROOT / 'docs/index.html'
 EXAMPLES = ROOT / 'examples'
 FILES = ['PROJECT.md','SPECIALIST.md','DELIVERY.md','HANDOFF.md']

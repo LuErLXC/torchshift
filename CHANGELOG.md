@@ -1,15 +1,15 @@
 # TorchShift · AI传火协议
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [v1.0.0](https://github.com/LuErLXC/torchshift/releases/tag/v1.0.0)
+[English](README.md) · [简体中文](README.zh-CN.md)
+
+## [v1.0.1](https://github.com/LuErLXC/torchshift/releases/tag/v1.0.1) · 2026-12-28
+
+The startup prompt now uses the project name in each language. Each case opens with the decision the team faced. The handoff challenge includes the tasks and scoring checklists, and the offline scorecard copies only the exercise name, groups, scores and missed checks.
+
+中英文启动提示词统一使用项目名称。两篇案例从团队遇到的具体问题讲起。接班挑战保留题目和评分表，离线工具复制成绩时只包含题目、组别、自评分数和漏项。
 
 ## v1.0.0 · 2026-12-28
 
-The first public release includes five prompts and a guide in English and Simplified Chinese. Start with a read-only project review, then choose whether to delegate work. Two project stories show how the coordinator checked a game animation and caught a risky default in a desktop app.
+Five prompts and a guide in each language, two project case studies, handoff exercises and an offline page.
 
-The offline page includes a single-chat exercise, a handoff challenge and a next-day test with downloadable files. It runs in a browser without a server.
-
-首个公开版提供简体中文和英文两套资料，每套有五份提示词和一份说明。先在一个对话里只读检查项目，再按需要授权分工。两篇实际案例记录了团队复查游戏救援动画、发现企业软件中误存规则风险的过程。
-
-离线页提供单次检查、AI 接班挑战和隔天交接练习。下载后用浏览器打开即可，练习材料可以单独保存。
-
-[License · 许可](LICENSE)　·　LuErLXC
+中英文各五份提示词和一份说明，另含两个实际项目案例、交接练习和离线工具。

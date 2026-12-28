@@ -10,11 +10,11 @@ TorchShift is for independent developers and small teams working on projects tha
 
 [Getting started](en/00-Getting-Started.md) · [Game development](examples/game-development.en.md) · [Desktop software](examples/desktop-software.en.md)
 
-[English prompts (.zip)](https://github.com/LuErLXC/torchshift/releases/download/v1.0.0/TorchShift-Protocol-en-v1.0.0.zip) · [Full bilingual kit (.zip)](https://github.com/LuErLXC/torchshift/releases/download/v1.0.0/TorchShift-v1.0.0.zip) · [Offline page (.html)](https://github.com/LuErLXC/torchshift/releases/download/v1.0.0/TorchShift-Offline.html)
+[English prompts (.zip)](https://github.com/LuErLXC/torchshift/releases/download/v1.0.1/TorchShift-Protocol-en-v1.0.1.zip) · [Full bilingual kit (.zip)](https://github.com/LuErLXC/torchshift/releases/download/v1.0.1/TorchShift-v1.0.1.zip) · [Offline page (.html)](https://github.com/LuErLXC/torchshift/releases/download/v1.0.1/TorchShift-Offline.html)
 
 ## What the coordinator does
 
-When each chat handles a different part of a project, you can end up relaying decisions and chasing replies yourself. TorchShift gives one chat that job. We call it the coordinator. You can keep working with it or go directly to any specialist.
+When each chat handles a different part of a project, you can end up relaying decisions and chasing replies yourself. Choose one chat as your coordinator to handle those follow-ups. You can keep working with it or go directly to any specialist.
 
 On one game project, the creator added a gameplay rule. The team had permission to update the design and had to leave the playable build alone.
 
@@ -56,7 +56,7 @@ The chat taking over interface design found a screen where the most prominent bu
 
 [![Illustration of two choices](assets/choice.en.png)](examples/desktop-software.en.md)
 
-These are anonymized accounts of real projects, with redrawn illustrations. The teams’ own tools are outside this kit.
+Both illustrations are based on anonymized records from the projects.
 
 ## File guide
 
@@ -75,13 +75,13 @@ Reviews and handoffs may use existing permissions. Specify read-only access if y
 
 ## Optional exercises
 
-You can use TorchShift without taking any of these exercises. They use fictional materials, so you can try them without sharing private files.
+These exercises use fictional records. You can try them without sharing your own files.
 
 - [Single review](examples/first-check.en.md) · Check an invitation, a reminder and a calendar after a schedule change.
 - [The AI handoff challenge](examples/challenge.en.md) · Hand over a podcast project in 90 words and check what the next chat missed. Includes an [email retry exercise](examples/challenge.en.md#email).
 - [Say it once, pick it up tomorrow](examples/day-two.en.md) · Change one decision in a project record. Ask a fresh chat to pick up the work the next day and inspect the files it edits.
 
-**Offline kit** · [Download the HTML file](https://github.com/LuErLXC/torchshift/releases/download/v1.0.0/TorchShift-Offline.html) and open it in your browser. In the full ZIP, open `docs/index.html`. Use the language switch at the top to choose English. You can copy prompts, read examples and save practice files. The page runs locally and never calls a model.
+**Offline kit** · [Download the HTML file](https://github.com/LuErLXC/torchshift/releases/download/v1.0.1/TorchShift-Offline.html) and open it in your browser. In the full ZIP, open `docs/index.html`. Use the language switch at the top to choose English. You can copy prompts, read examples and save practice files. The page runs locally and never calls a model.
 
 ## A note from the author
 
@@ -101,6 +101,6 @@ Maybe we could make something fun together.
 
 ## License
 
-Prompts, guides, illustrations and exercises are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You can adapt them and sell your work. Credit LuErLXC, link to the source and license, and indicate changes. The code uses the [MIT License](LICENSES/MIT.txt). Keep its copyright and license notices. An invitation to collaborate is always optional.
+Prompts, guides, illustrations and exercises are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You can adapt them and sell your work. Credit LuErLXC, link to the source and license, and indicate changes. The code uses the [MIT License](LICENSES/MIT.txt). Keep its copyright and license notices.
 
-[License details and attribution example](LICENSE) · Protocol v1.0 · The prompts retain the title *Universal AI Collaboration System*.
+[License details and attribution example](LICENSE)

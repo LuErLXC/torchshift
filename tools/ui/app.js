@@ -51,7 +51,7 @@ function renderScore(){
   const bodyEl=document.createElement('p');bodyEl.textContent=body;bodyEl.className='tiny';line.append(bodyEl);list.append(line);
  });
  el('share').hidden=lines.length===0;
- txt('report',[t('AI传火协议 · 接班挑战','TorchShift · Handoff')+' / '+el(mode==='relay'?'t1':'t2').textContent,...lines,t('A 只发任务 · B 加传火指令｜虚构题，自评。你会漏掉哪一条？','A task only · B with TorchShift | Fictional case, self-scored. What would your AI miss?')].join('\n'));
+ txt('report',[t('AI传火协议 · 接班挑战','TorchShift · Handoff')+' / '+el(mode==='relay'?'t1':'t2').textContent,...lines,t('A 只发任务 · B 加传火指令｜虚构题，自评。','A task only · B with TorchShift | Fictional case, self-scored.')].join('\n'));
 }
 let pathIndex=0,caseIndex=0,folder='museum';
 const chosen=()=>data[lang].first[pathIndex];
@@ -67,7 +67,7 @@ function introDemo(){
  txt('demoPrompt',v.demo);
  txt('lookK',t('对照答案','CHECK THE REPLY'));
  txt('lookTitle',t('参考结果','Sample review'));
- txt('lookHelp',t('点开一项，看它是怎么影响其他工作的。手头没有 Codex 也能直接看。','Open any item to see how the change affects it. You can read the example here without Codex.'));
+ txt('lookHelp',t('点开一项，看它是怎么影响其他工作的。','Open any item to see how the change affects it.'));
  const checks=[
  [t('提醒邮件里的相对日期','The date in the email'),t('如果按计划在周四发，“明天见”仍然指周五。先查邮件发了没有。没发就把日期写清楚，已经发了先核对收件人，再决定怎么更正。','If sent Thursday, “tomorrow” means Friday. First find out if it went out. If it’s still a draft, name Saturday explicitly. If it went out, check the recipients before deciding on a correction.')],
  [t('日历中需要调整的一项','The two Friday events'),t('只挪下午的分享会。周五上午的设备测试照旧。','Move the talk to Saturday at 2 pm. Keep the Friday morning equipment check.')],
@@ -83,7 +83,7 @@ const startup=()=>taskFull(data[lang].start,data[lang].overview);
 function product(){
  txt('kicker',t('AI传火协议   /   5 份 Markdown 项目协作提示词','TORCHSHIFT   /   PROMPTS FOR CODEX'));
  txt('title',t('用一个 Codex 对话\n管理整个项目','Coordinate a project\nfrom one Codex chat'));
- txt('sub',t('这套提示词为独立开发者和小团队准备。把它发给一个 Codex 对话，让它梳理进度、建议分工、核对成果并写好交接记录。直接调动其他 AI 需要工具支持和你的授权。','Five Markdown prompts for independent developers and small teams. One chat can review progress, propose assignments, check the work and leave handoff notes. Direct delegation requires compatible tools and your permission.'));
+ txt('sub',t('这套提示词为独立开发者和小团队准备。把启动提示词发给一个 Codex 对话，让它梳理进度、建议分工、核对成果并写好交接记录。直接调动其他 AI 需要工具支持和你的授权。','Five Markdown prompts for independent developers and small teams. One chat can review progress, propose assignments, check the work and leave handoff notes. Direct delegation requires compatible tools and your permission.'));
  txt('takeCopy',t('复制启动提示词','Copy startup prompt'));
  txt('takeMore',t('使用说明 ↓','How to start ↓'));
  txt('coord',t('负责协调的对话','Coordinator chat'));
@@ -108,7 +108,7 @@ function product(){
  txt('exampleTitle',t('两个团队的实际用法','How two teams used it'));
  txt('actual',caseIndex?t('项目负责人把界面设计交给一个新对话。负责协调的对话先和原来四个对话核对分工，再把新发现的问题写进开发计划。','A new chat took on interface design. The coordinator checked the split of responsibilities with four existing chats and carried the issue into the development plan.'):t('同一项目里，主创要求把一个新玩法先写进设计。负责协调的对话找了八个相关对话逐个核对，设计文档更新了，试玩版没动。','On the same project, the creator requested a design-only change. The coordinator checked with eight relevant chats. The team updated the design and left the playable build alone.'));
  txt('labHead',t('可选练习','Optional exercises'));
- txt('labText',t('用虚构资料试一次核对、换对话接班或隔天继续。使用提示词无需参加练习。','Use fictional records to try a review, a handoff or a next-day exercise. All exercises are optional.'));
+ txt('labText',t('用虚构资料试一次核对、换对话接班或隔天继续。','Use fictional records to try a review, a handoff or a next-day exercise.'));
  txt('labBtn',t('查看练习','Browse exercises'));
 }
 function renderExtra(){
@@ -144,14 +144,14 @@ function renderExtra(){
  txt('ex0',t('游戏动作','Animation'));txt('ex1',t('企业软件','Desktop software'));showState('ex0',!caseIndex);showState('ex1',!!caseIndex);
  el('pic').src=data[lang].pictures[caseIndex];el('pic').alt=caseIndex?t('两种处理方式的按钮示意','Illustration of the two options'):t('只有一个人的救援动作示意','Only the rescuer appears in the stills');
  txt('opinion',caseIndex?t('“记为个人方法”比“只这次”醒目。团队决定试另一种顺序，先处理这次，再单独问要不要记住。误存是否减少，还要实测。','“Save for next time” was more prominent. The team planned a test of handling the exception first, then asking whether to save it. The effect is unknown.'):t('一场救援戏的抽帧里，被救的人没有显示。团队保留单人动作的检查结果，两人接触那一刻还要补验。','The person being rescued was hidden in every still. The team kept the solo movement check. Contact between the two characters still needs review.'));
- txt('limits',t('两张图都按实际记录重绘。两个项目各有自己的工具。','Illustrations based on project records. Both teams used their own tools.'));
+ txt('limits',t('配图根据匿名项目记录重绘。','Illustrations based on anonymized project records.'));
  return;
  }
  const info=data[lang].day;
  txt('hint',t('一个人玩，选一种方法和一道题就够。A 只发任务，B 另外附上传火指令。做对照时两组各用一题，工具、权限和时限相同。','For practice, pick one method and one case. A uses the task alone. B adds TorchShift. To compare, use different cases with the same tools, access and time limit.'));
  txt('lt',t('第一天，做一张工作清单','Start with one case'));
  for(let k of ['museum','course']){showState(k,k===folder);txt(k,info[k].title)}
- txt('lh',t('下载并解压到独立空目录。让新对话只读这四个文件和你复制的任务，允许它按要求写两份文件。把结果另存到目录外。','Extract into an empty folder. Give a new chat those four files and the day-one prompt. Let it edit the two requested files. Save a copy of its results outside the folder.'));
+ txt('lh',t('下载并解压到独立空目录。把这四个文件和首日任务交给新对话，只允许修改 DELIVERY.md 和 HANDOFF.md。把结果另存到目录外。','Extract into an empty folder. Give a new chat those four files and the day-one prompt. Allow edits only to DELIVERY.md and HANDOFF.md. Save a copy of its results outside the folder.'));
  txt('saveSet',t('下载独立题包','Download case ZIP'));txt('startDay',t('复制首日指令','Copy day one')+' · '+group);txt('d1label',t('查看首日全文','Day one text')+' · '+size(day(false)));txt('d1',day(false));
  txt('eventHead',t('第一天结束后，只传一次','After day one, pass it on once'));
  txt('eventHelp',t('你来把下方那句话追加到 SPECIALIST.md。不要告诉接手的对话改了什么。若改用双方都能读的独立专业对话，只发到那里，不要再写文件。','Append the line below to SPECIALIST.md. Keep the change out of the task prompt. If you chose a separate specialist chat both chats can read, send it only there instead.'));

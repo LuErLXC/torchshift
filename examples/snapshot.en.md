@@ -2,9 +2,7 @@
 
 [简体中文](snapshot.zh-CN.md) · [How TorchShift works](../README.md)
 
-When you move a project to a new chat, this template helps the old chat write a handoff note. It comes from TorchShift, a set of prompts for coordinating project work in Codex.
-
-A new chat may have no access to the conversation you’re leaving. While the old chat is still available, ask it to record which version to use, what remains uncertain, and how far the next chat may go. The two chats are all you need.
+A new chat may have no access to the conversation you’re leaving. Ask the old chat to record which version to use, what remains uncertain and what the next chat has permission to do.
 
 ## Step 1. Send this to the old chat
 

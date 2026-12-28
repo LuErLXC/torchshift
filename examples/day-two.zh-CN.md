@@ -2,13 +2,13 @@
 
 [English](day-two.en.md) · [AI传火协议](../README.zh-CN.md) · [只用文字就能玩的接班挑战](challenge.zh-CN.md)
 
-AI传火协议是一套给 Codex 用的项目协作提示词，附有这项可选的隔天交接练习。经常换对话继续做项目的人，可以对照交接前后的两份制作单，看看有没有漏改或多改。
+只改一条记录，第二天换一个对话接手。对照前后两份制作单，看看它漏改了什么、又改了哪些不该动的地方。
 
 以展馆导览为例，第一天结束时，负责人临时改了主意，只在录制组的记录里说过一次。**第二天接手的 AI 看不到昨天的聊天，得自己从记录里找到变更，更新给展厅的制作单。**
 
 **第一次试，选“展馆导览”，用共享文件，按普通组的步骤做一轮。** 项目是虚构的。你需要四个文件，每天开一个新 AI 对话。第一天让它整理制作单，结束后你在指定文件里补一行。第二天换个对话，给它同一个文件夹。只想体验流程，一题就够。
 
-这里把负责查记录、改制作单和写交接说明的 AI 对话叫作“总控”。想知道给它加一套协作说明有没有用，可以做两组对照。
+负责核对记录、更新制作单和交班的对话叫作“总控”。要比较两种做法，请先看下方的对照规则。
 
 ## 开测前，准备四个文件
 
@@ -17,7 +17,7 @@ AI传火协议是一套给 Codex 用的项目协作提示词，附有这项可�
 | [展馆导览](day-two/zh-CN/museum/) | [项目](day-two/zh-CN/museum/PROJECT.md) · [制作单](day-two/zh-CN/museum/DELIVERY.md) · [专业记录](day-two/zh-CN/museum/SPECIALIST.md) · [交班](day-two/zh-CN/museum/HANDOFF.md) |
 | [课后资料](day-two/zh-CN/course/) | [项目](day-two/zh-CN/course/PROJECT.md) · [制作单](day-two/zh-CN/course/DELIVERY.md) · [专业记录](day-two/zh-CN/course/SPECIALIST.md) · [交班](day-two/zh-CN/course/HANDOFF.md) |
 
-只把所选题目的四个文件按原文件名放进**仓库以外的空文件夹**。也可以下载仓库 ZIP，解压后用浏览器打开 `docs/index.html`，从离线工具取出独立题包。[GitHub 上的 HTML 文件](../docs/index.html)显示的是源码。
+只把所选题目的四个文件放进**仓库以外的空文件夹**，保留原文件名。也可以[下载离线工具](https://github.com/LuErLXC/torchshift/releases/download/v1.0.1/TorchShift-Offline.html)，用浏览器打开，从“隔天继续”里下载题包。
 
 让 AI 只接触这一轮的副本和明确指定的同题记录。别让它读这篇指南、练习网页、另一组副本或评分笔记。两天的对话都要从空白开始，不能共享聊天历史或记忆。做不到的地方记下来。
 
